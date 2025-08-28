@@ -36,3 +36,7 @@
 @if (isModalOpen) {
     <app-modal (isOpen)="closeModal()" [idMateria]="registroSeleccionada.idMateria"></app-modal>
 }
+
+@if (show) {
+    <app-notificaciones (isOpen)="closeNotificacion()" [type]="type" [Message]="Message"></app-notificaciones>
+}

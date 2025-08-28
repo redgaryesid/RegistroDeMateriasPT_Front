@@ -30,3 +30,7 @@
         </section>
     </div>
 </main>
+
+@if (show) {
+    <app-notificaciones (isOpen)="closeNotificacion()" [type]="type" [Message]="Message"></app-notificaciones>
+}
