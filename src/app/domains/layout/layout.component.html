@@ -1,0 +1,21 @@
+<main class="bg-gray-100 grid grid-cols-5 h-dvh">
+    <aside class="bg-white rounded-2xl col-span-1 m-4"><!--Seccion de la barra lateral -->
+        <app-nav-bar></app-nav-bar>
+        
+    </aside>
+    <section class="col-span-4 h-full grid grid-rows-7 p-4"> <!--Seccion del contenido principal-->
+        <div class="text-display-xl p-4 row-span-1">
+            <h1>Hola {{estudiante?.nombre}}, bienvenido</h1>
+        </div>
+        <div class="flex flex-col row-span-6 h-full justify-between bg-white rounded-2xl p-4">
+            
+            <div class="h-full overflow-auto max-h-[600px]">
+                <router-outlet></router-outlet>
+            </div>
+            
+            <footer class="flex bg-primary justify-center text-white w-24 h-11 rounded-2xl ">
+                <button>Volver</button>
+            </footer>
+        </div>
+    </section>
+</main>

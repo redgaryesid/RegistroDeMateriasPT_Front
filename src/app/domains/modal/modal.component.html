@@ -1,0 +1,33 @@
+<div class="p-4">
+  <!-- Modal -->
+   
+<div class="modal-backdrop" >
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Lista de datos</h2>
+      </div>
+      <div class="modal-body">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (item of registros; track $index) {
+                <tr>
+                    <td>{{ item.estudiante.nombre }}</td>
+                </tr>
+            }
+            
+          </tbody>
+        </table>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-danger" (click)="closeModal()">Cerrar</button>
+      </div>
+    </div>
+  </div>
+   
+  
+</div>

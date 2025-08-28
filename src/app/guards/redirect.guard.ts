@@ -1,0 +1,26 @@
+import { Injectable } from '@angular/core';
+import { CanActivate, Router} from '@angular/router';
+
+import { TokenService } from '../services/token.service';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class RedirectGuard implements CanActivate {
+
+  constructor(
+    private readonly tokenService: TokenService,
+    private readonly router: Router
+  ) { }
+
+  canActivate():boolean {
+    const isValidToken = this.tokenService.getToken();
+    console.log('isValidToken', isValidToken);
+    if (isValidToken) {
+      this.router.navigate(['/']);
+      return false;
+    }
+    return true;
+  }
+  
+}
